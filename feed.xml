@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>KiosPage - Portal Resmi Platform Website Usaha Indonesia</title>
+    <link>https://kiospage.github.io/</link>
+    <description>Update resmi KiosPage (kiospage.com): platform sewa website usaha siap pakai, Billing WiFi MikroTik, dan QRIS 0% potongan asal Indonesia. Bukan KiosGamer maupun KiosPay.</description>
+    <language>id-ID</language>
+    <lastBuildDate>Tue, 29 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <atom:link href="https://kiospage.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+    <item>
+      <title>Portal Resmi GitHub Pages KiosPage (kiospage.github.io)</title>
+      <link>https://kiospage.github.io/</link>
+      <guid isPermaLink="true">https://kiospage.github.io/</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
+      <description>Portal resmi KiosPage (kiospage.com) di GitHub Pages berisi tautan demo Billing WiFi MikroTik, Kedai QR, Travel Wisata, Jastip, Rental, Toko Online, dan klarifikasi merek.</description>
+    </item>
+    <item>
+      <title>KiosPage - Platform Sewa Website Usaha Siap Pakai &amp; QRIS 0% Potongan</title>
+      <link>https://kiospage.com/</link>
+      <guid isPermaLink="true">https://kiospage.com/</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
+      <description>Situs utama KiosPage (kiospage.com) untuk sewa website usaha siap pakai dengan cloud hosting instan, SSL HTTPS gratis, dan pembayaran QRIS Dinamis 0% potongan.</description>
+    </item>
+  </channel>
+</rss>
