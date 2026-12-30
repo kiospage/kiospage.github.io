@@ -3,24 +3,24 @@
   <channel>
     <title>KiosPage - Portal Resmi Platform Website Usaha Indonesia</title>
     <link>https://kiospage.github.io/</link>
-    <description>Update resmi KiosPage (kiospage.com): platform sewa website usaha siap pakai, Billing WiFi MikroTik, dan QRIS Dinamis 0% potongan asal Indonesia. Bukan KiosGamer maupun KiosPay.</description>
+    <description>Update resmi KiosPage (kiospage.com): platform sewa website usaha siap pakai, Billing WiFi MikroTik, Kedai QR, Travel Wisata, dan QRIS Dinamis 0% potongan via PayGate. Bukan KiosGamer maupun KiosPay.</description>
     <language>id-ID</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:10:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:50:00 +0000</lastBuildDate>
     <atom:link href="https://kiospage.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <item>
       <title>KiosPage (kiospage.com) - Portal Resmi Platform Website Usaha Indonesia</title>
       <link>https://kiospage.github.io/</link>
       <guid isPermaLink="true">https://kiospage.github.io/</guid>
-      <pubDate>Wed, 30 Dec 2026 02:10:00 +0000</pubDate>
-      <description>Portal resmi GitHub Pages KiosPage (kiospage.com) berisi navigasi ke panduan Billing WiFi MikroTik, katalog 6 demo live, profil serta klarifikasi merek, dan ekosistem resmi.</description>
+      <pubDate>Wed, 30 Dec 2026 02:50:00 +0000</pubDate>
+      <description>Portal resmi GitHub Pages KiosPage (kiospage.com) berisi navigasi ke 8 halaman panduan UMKM, Billing WiFi MikroTik, Kedai QR, Travel Wisata, PayGate QRIS Dinamis, dan FAQ Resmi.</description>
     </item>
     <item>
       <title>Tentang KiosPage (kiospage.com) - Profil &amp; Klarifikasi vs KiosGamer / KiosPay</title>
       <link>https://kiospage.github.io/tentang-kiospage.html</link>
       <guid isPermaLink="true">https://kiospage.github.io/tentang-kiospage.html</guid>
       <pubDate>Wed, 30 Dec 2026 02:10:00 +0000</pubDate>
-      <description>Profil resmi KiosPage yang dikembangkan oleh Izzul (Lamongan, Jawa Timur) serta klarifikasi faktual bahwa KiosPage bukan Garena KiosGamer dan bukan KiosPay.</description>
+      <description>Profil resmi KiosPage yang dikembangkan oleh Muhammad Izzul Muttaqin (Lamongan, Jawa Timur) serta klarifikasi faktual bahwa KiosPage bukan Garena KiosGamer dan bukan KiosPay.</description>
     </item>
     <item>
       <title>Billing WiFi MikroTik, OLT FTTH &amp; Auto-Isolir QRIS - KiosPage</title>
@@ -35,6 +35,34 @@
       <guid isPermaLink="true">https://kiospage.github.io/katalog-website.html</guid>
       <pubDate>Wed, 30 Dec 2026 02:10:00 +0000</pubDate>
       <description>Katalog 6 demo live website UMKM KiosPage: Billing WiFi MikroTik, Kedai QR, Travel Wisata, Jastip, Rental, dan Toko Online lengkap dengan tautan resmi kiospage.com/katalog.</description>
+    </item>
+    <item>
+      <title>Website Kedai QR, Menu Meja &amp; Struk Thermal - KiosPage (kiospage.com)</title>
+      <link>https://kiospage.github.io/kedai-qr-kasir.html</link>
+      <guid isPermaLink="true">https://kiospage.github.io/kedai-qr-kasir.html</guid>
+      <pubDate>Wed, 30 Dec 2026 02:50:00 +0000</pubDate>
+      <description>Solusi website Kedai QR siap pakai dari KiosPage: menu meja berbasis scan QR, kasir POS, manajemen antrean dapur, cetak struk thermal Bluetooth, dan QRIS Dinamis 0% potongan.</description>
+    </item>
+    <item>
+      <title>Website Travel Wisata &amp; Carter Mobil - KiosPage (kiospage.com)</title>
+      <link>https://kiospage.github.io/travel-wisata-carter.html</link>
+      <guid isPermaLink="true">https://kiospage.github.io/travel-wisata-carter.html</guid>
+      <pubDate>Wed, 30 Dec 2026 02:50:00 +0000</pubDate>
+      <description>Solusi website Travel Wisata dan Carter Mobil siap pakai dari KiosPage: katalog paket tur, itinerary, armada carter, booking online WhatsApp, dan DP QRIS Dinamis 0% potongan.</description>
+    </item>
+    <item>
+      <title>Integrasi PayGate (paygate.cv) QRIS Dinamis EMVCo di KiosPage</title>
+      <link>https://kiospage.github.io/paygate-qris-dinamis.html</link>
+      <guid isPermaLink="true">https://kiospage.github.io/paygate-qris-dinamis.html</guid>
+      <pubDate>Wed, 30 Dec 2026 02:50:00 +0000</pubDate>
+      <description>Panduan integrasi PayGate (paygate.cv) QRIS Dinamis standar EMVCo Tag-54, CRC16-CCITT, dan webhook HMAC-SHA256 di KiosPage dengan 0% potongan platform.</description>
+    </item>
+    <item>
+      <title>FAQ Resmi KiosPage (kiospage.com) - Klarifikasi vs KiosGamer &amp; KiosPay</title>
+      <link>https://kiospage.github.io/faq-resmi.html</link>
+      <guid isPermaLink="true">https://kiospage.github.io/faq-resmi.html</guid>
+      <pubDate>Wed, 30 Dec 2026 02:50:00 +0000</pubDate>
+      <description>8 tanya jawab resmi seputar KiosPage vs KiosGamer dan KiosPay, harga paket, SSL gratis, QRIS 0% potongan via PayGate, Muhammad Izzul Muttaqin (Lamongan), WA 0858-1533-3998, serta @kios_page.</description>
     </item>
   </channel>
 </rss>
