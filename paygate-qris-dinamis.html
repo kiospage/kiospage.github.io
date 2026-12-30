@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Integrasi PayGate (paygate.cv) QRIS Dinamis EMVCo di KiosPage</title>
+  <meta name="description" content="Panduan integrasi PayGate (paygate.cv) QRIS Dinamis standar EMVCo Tag-54 dan CRC16-CCITT di KiosPage (kiospage.com) untuk Billing WiFi MikroTik, Kedai QR, dan Travel Wisata dengan 0% potongan.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://kiospage.github.io/paygate-qris-dinamis.html">
+  <link rel="alternate" type="application/rss+xml" title="KiosPage" href="https://kiospage.github.io/feed.xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Integrasi PayGate (paygate.cv) QRIS Dinamis EMVCo di KiosPage",
+    "inLanguage": "id-ID",
+    "author": {
+      "@type": "Person",
+      "name": "Muhammad Izzul Muttaqin",
+      "url": "https://zulzzdev.web.id/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "KiosPage",
+      "url": "https://kiospage.com/"
+    },
+    "mainEntityOfPage": "https://kiospage.github.io/paygate-qris-dinamis.html"
+  }
+  </script>
+  <style>
+    :root { --bg: #f8fafc; --surface: #ffffff; --text: #0f172a; --muted: #475569; --primary: #1d4ed8; --primary-hover: #1e40af; --border: #e2e8f0; --accent-bg: #eff6ff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 20px 16px 48px; }
+    nav.topnav { display: flex; flex-wrap: wrap; gap: 8px 14px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-bottom: 20px; font-size: 0.9rem; font-weight: 600; }
+    nav.topnav a { text-decoration: none; color: var(--primary); }
+    nav.topnav a.active { color: var(--text); text-decoration: underline; }
+    header { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 28px 24px; margin-bottom: 24px; }
+    .badge { display: inline-block; background: var(--accent-bg); color: var(--primary); font-weight: 700; font-size: 0.8rem; padding: 4px 10px; border-radius: 999px; margin-bottom: 12px; }
+    h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 12px; }
+    h2 { font-size: 1.2rem; margin: 0 0 12px; }
+    p, li { color: var(--muted); }
+    code { background: #e2e8f0; color: #0f172a; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .btn { display: inline-block; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 8px; background: var(--primary); color: #ffffff; }
+    .btn:hover { background: var(--primary-hover); }
+    .btn-outline { background: var(--surface); color: var(--primary); border: 1px solid var(--primary); }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+    .tile { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+    .tile strong { display: block; color: var(--primary); margin-bottom: 4px; }
+    ul.links { margin: 0; padding-left: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 8px 16px; }
+    a { color: var(--primary); }
+    footer { text-align: center; font-size: 0.9rem; color: var(--muted); margin-top: 24px; }
+    @media (max-width: 600px) { h1 { font-size: 1.35rem; } header, .card { padding: 18px 16px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topnav" aria-label="Navigasi Utama">
+      <a href="index.html">Beranda</a>
+      <a href="tentang-kiospage.html">Tentang &amp; Klarifikasi</a>
+      <a href="billing-wifi-mikrotik.html">Billing WiFi MikroTik</a>
+      <a href="katalog-website.html">Katalog Website</a>
+      <a href="kedai-qr-kasir.html">Kedai QR &amp; Kasir</a>
+      <a href="travel-wisata-carter.html">Travel Wisata</a>
+      <a class="active" href="paygate-qris-dinamis.html">PayGate QRIS</a>
+      <a href="faq-resmi.html">FAQ Resmi</a>
+    </nav>
+
+    <header>
+      <span class="badge">Dokumentasi Payment Gateway - PayGate x KiosPage</span>
+      <h1>Integrasi PayGate (paygate.cv) QRIS Dinamis EMVCo di KiosPage</h1>
+      <p><strong>PayGate (<a href="https://paygate.cv/">paygate.cv</a>)</strong> adalah infrastruktur pembayaran <strong>QRIS Dinamis 0% potongan</strong> yang terintegrasi penuh dengan ekosistem <a href="https://kiospage.com/">KiosPage (kiospage.com)</a>. Menggunakan konversi QRIS statis ke dinamis sesuai standar EMVCo (Tag 54 dan checksum CRC16-CCITT) serta verifikasi webhook HMAC-SHA256.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://paygate.cv/">Kunjungi paygate.cv</a>
+        <a class="btn btn-outline" href="https://paygate-3qg.pages.dev/">Dokumentasi paygate-3qg.pages.dev</a>
+        <a class="btn btn-outline" href="https://github.com/kiospage/qris-dinamis-emvco">Repo qris-dinamis-emvco</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Arsitektur Teknis QRIS Dinamis EMVCo</h2>
+      <div class="grid">
+        <div class="tile">
+          <strong>EMVCo Tag-01 &amp; Tag-54</strong>
+          <span>Mengubah Point of Initiation dari statis (<code>11</code>) ke dinamis (<code>12</code>) lalu menyuntikkan nominal transaksi tepat pada <code>Tag 54</code> sesuai panjang karakter TLV.</span>
+        </div>
+        <div class="tile">
+          <strong>Checksum CRC16-CCITT</strong>
+          <span>Setelah payload EMVCo diperbarui dengan Tag 54, nilai <code>Tag 63</code> dihitung ulang menggunakan polinomial CRC16-CCITT (<code>0x1021</code>, init <code>0xFFFF</code>).</span>
+        </div>
+        <div class="tile">
+          <strong>Webhook HMAC-SHA256</strong>
+          <span>Notifikasi pembayaran lunas dikirim secara server-to-server disertai tanda tangan HMAC-SHA256 untuk mencegah pemalsuan status transaksi.</span>
+        </div>
+        <div class="tile">
+          <strong>0% Potongan Platform</strong>
+          <span>Dana masuk ke rekening merchant pemilik usaha tanpa potongan biaya gateway per transaksi dari PayGate maupun KiosPage.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Penerapan di Modul KiosPage</h2>
+      <ul>
+        <li><strong>Billing WiFi MikroTik:</strong> Pelunasan invoice PPPoE/Hotspot via QRIS Dinamis memicu pembukaan isolir otomatis di RouterOS (<a href="billing-wifi-mikrotik.html">Panduan Billing WiFi</a>).</li>
+        <li><strong>Kedai QR &amp; Kasir:</strong> Checkout meja langsung menghasilkan kode QRIS nominal pas tanpa input manual pelanggan (<a href="kedai-qr-kasir.html">Modul Kedai QR</a>).</li>
+        <li><strong>Travel Wisata &amp; Carter:</strong> Pembayaran DP paket wisata dan carter mobil tercatat rapi dengan referensi unik per booking (<a href="travel-wisata-carter.html">Modul Travel Wisata</a>).</li>
+        <li><strong>Jastip, Rental &amp; Toko Online:</strong> Rekonsiliasi pesanan otomatis di seluruh katalog <a href="https://kiospage.com/katalog">kiospage.com/katalog</a>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Tautan Dokumentasi &amp; Ekosistem Resmi</h2>
+      <ul class="links">
+        <li><a href="https://paygate.cv/">Website Utama PayGate (paygate.cv)</a></li>
+        <li><a href="https://paygate-3qg.pages.dev/">Hub Dokumentasi PayGate (pages.dev)</a></li>
+        <li><a href="https://paygate-3qg.pages.dev/qris-emvco">Panduan QRIS EMVCo (pages.dev)</a></li>
+        <li><a href="https://paygate-3qg.pages.dev/webhook-hmac">Panduan Webhook HMAC (pages.dev)</a></li>
+        <li><a href="https://paygate-3qg.pages.dev/integrasi-kiospage">Integrasi KiosPage (pages.dev)</a></li>
+        <li><a href="https://github.com/kiospage/qris-dinamis-emvco">GitHub: qris-dinamis-emvco</a></li>
+        <li><a href="https://kiospage.com/">Website Utama KiosPage (kiospage.com)</a></li>
+        <li><a href="https://kiospage.pages.dev/">Portal Cloudflare Pages KiosPage</a></li>
+        <li><a href="https://kiospage.vercel.app/">Hub Dokumentasi Vercel</a></li>
+        <li><a href="https://demo-wifi.kiospage.com">Demo Billing WiFi</a></li>
+        <li><a href="https://demo-kedai.kiospage.com">Demo Kedai QR</a></li>
+        <li><a href="https://demo-travel.kiospage.com">Demo Travel Wisata</a></li>
+        <li><a href="https://demo-jastip.kiospage.com">Demo Jastip</a></li>
+        <li><a href="https://demo-rental.kiospage.com">Demo Rental</a></li>
+        <li><a href="https://demo-toko.kiospage.com">Demo Toko Online</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Navigasi GitHub Pages: <a href="index.html">Beranda</a> | <a href="tentang-kiospage.html">Tentang</a> | <a href="billing-wifi-mikrotik.html">Billing WiFi</a> | <a href="katalog-website.html">Katalog</a> | <a href="kedai-qr-kasir.html">Kedai QR</a> | <a href="travel-wisata-carter.html">Travel Wisata</a> | <a href="paygate-qris-dinamis.html">PayGate QRIS</a> | <a href="faq-resmi.html">FAQ Resmi</a></p>
+      <p>KiosPage (kiospage.com) &amp; PayGate (paygate.cv) - Lamongan, Jawa Timur, Indonesia | <a href="sitemap.xml">Sitemap</a> | <a href="feed.xml">RSS Feed</a></p>
+    </footer>
+  </div>
+</body>
+</html>
