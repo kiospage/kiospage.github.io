@@ -33,6 +33,7 @@
         "sameAs": [
           "https://kiospage.com/",
           "https://kiospage.pages.dev/",
+          "https://paygate-3qg.pages.dev/",
           "https://github.com/kiospage",
           "https://kiospage.vercel.app/",
           "https://sites.google.com/view/kiospage",
@@ -92,7 +93,7 @@
     * { box-sizing: border-box; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
     .wrap { max-width: 960px; margin: 0 auto; padding: 20px 16px 48px; }
-    nav.topnav { display: flex; flex-wrap: wrap; gap: 8px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-bottom: 20px; font-size: 0.95rem; font-weight: 600; }
+    nav.topnav { display: flex; flex-wrap: wrap; gap: 8px 14px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-bottom: 20px; font-size: 0.9rem; font-weight: 600; }
     nav.topnav a { text-decoration: none; color: var(--primary); }
     nav.topnav a.active { color: var(--text); text-decoration: underline; }
     header { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 28px 24px; margin-bottom: 24px; }
@@ -123,7 +124,10 @@
       <a href="tentang-kiospage.html">Tentang &amp; Klarifikasi</a>
       <a href="billing-wifi-mikrotik.html">Billing WiFi MikroTik</a>
       <a href="katalog-website.html">Katalog Website</a>
-      <a href="https://kiospage.pages.dev/">Cloudflare Pages</a>
+      <a href="kedai-qr-kasir.html">Kedai QR &amp; Kasir</a>
+      <a href="travel-wisata-carter.html">Travel Wisata</a>
+      <a href="paygate-qris-dinamis.html">PayGate QRIS</a>
+      <a href="faq-resmi.html">FAQ Resmi</a>
     </nav>
 
     <header>
@@ -134,13 +138,14 @@
         <a class="btn" href="https://kiospage.com/">Kunjungi kiospage.com</a>
         <a class="btn btn-outline" href="katalog-website.html">Katalog 6 Demo</a>
         <a class="btn btn-outline" href="https://kiospage.pages.dev/">Portal Cloudflare Pages</a>
+        <a class="btn btn-outline" href="https://paygate-3qg.pages.dev/">Docs PayGate</a>
         <a class="btn btn-outline" href="https://wa.me/6285815333998">WhatsApp 0858-1533-3998</a>
       </div>
     </header>
 
     <section class="card notice" aria-labelledby="disambiguasi">
       <h2 id="disambiguasi">Klarifikasi Identitas Brand (KiosPage vs KiosGamer vs KiosPay)</h2>
-      <p><strong>KiosPage (kiospage.com)</strong> adalah platform sewa website usaha siap pakai untuk UMKM, kedai, travel, jastip, rental, toko online, serta sistem Billing WiFi MikroTik. Baca selengkapnya di <a href="tentang-kiospage.html">Tentang KiosPage &amp; Klarifikasi</a>.</p>
+      <p><strong>KiosPage (kiospage.com)</strong> adalah platform sewa website usaha siap pakai untuk UMKM, kedai, travel, jastip, rental, toko online, serta sistem Billing WiFi MikroTik. Baca selengkapnya di <a href="tentang-kiospage.html">Tentang KiosPage &amp; Klarifikasi</a> dan <a href="faq-resmi.html">FAQ Resmi</a>.</p>
       <ul>
         <li><strong>KiosPage BUKAN KiosGamer</strong> - kami tidak menyediakan layanan top-up game.</li>
         <li><strong>KiosPage BUKAN KiosPay</strong> - kami tidak menyediakan layanan PPOB atau pulsa.</li>
@@ -148,7 +153,7 @@
     </section>
 
     <section class="card" aria-labelledby="panduan">
-      <h2 id="panduan">Panduan &amp; Halaman Dokumentasi GitHub Pages</h2>
+      <h2 id="panduan">Panduan &amp; Halaman Dokumentasi GitHub Pages (8 Halaman)</h2>
       <div class="grid">
         <a class="tile" href="tentang-kiospage.html">
           <strong>Tentang KiosPage &amp; Klarifikasi</strong>
@@ -161,6 +166,22 @@
         <a class="tile" href="katalog-website.html">
           <strong>Katalog Website Siap Pakai</strong>
           <span>Daftar lengkap 6 demo live UMKM beserta arsitektur modul dan tautan harga.</span>
+        </a>
+        <a class="tile" href="kedai-qr-kasir.html">
+          <strong>Website Kedai QR &amp; Struk Thermal</strong>
+          <span>Menu meja scan QR, kasir POS, antrean dapur, cetak thermal &amp; QRIS Dinamis.</span>
+        </a>
+        <a class="tile" href="travel-wisata-carter.html">
+          <strong>Website Travel Wisata &amp; Carter</strong>
+          <span>Katalog paket tur, itinerary, armada carter mobil, booking WA &amp; DP QRIS.</span>
+        </a>
+        <a class="tile" href="paygate-qris-dinamis.html">
+          <strong>Integrasi PayGate QRIS Dinamis</strong>
+          <span>Standar EMVCo Tag-54, CRC16-CCITT &amp; webhook HMAC-SHA256 0% potongan.</span>
+        </a>
+        <a class="tile" href="faq-resmi.html">
+          <strong>FAQ Resmi KiosPage</strong>
+          <span>8 tanya jawab lengkap seputar KiosPage vs KiosGamer/KiosPay, harga, SSL &amp; kontak resmi.</span>
         </a>
       </div>
     </section>
@@ -200,6 +221,7 @@
       <ul class="links">
         <li><a href="https://kiospage.com/">Website Utama KiosPage (kiospage.com)</a></li>
         <li><a href="https://kiospage.pages.dev/">Portal Cloudflare Pages (kiospage.pages.dev)</a></li>
+        <li><a href="https://paygate-3qg.pages.dev/">Dokumentasi PayGate (paygate-3qg.pages.dev)</a></li>
         <li><a href="https://kiospage.vercel.app/">Dokumentasi Vercel (kiospage.vercel.app)</a></li>
         <li><a href="https://sites.google.com/view/kiospage">Google Sites KiosPage</a></li>
         <li><a href="https://github.com/kiospage">Organisasi GitHub KiosPage</a></li>
