@@ -3,24 +3,38 @@
   <channel>
     <title>KiosPage - Portal Resmi Platform Website Usaha Indonesia</title>
     <link>https://kiospage.github.io/</link>
-    <description>Update resmi KiosPage (kiospage.com): platform sewa website usaha siap pakai, Billing WiFi MikroTik, dan QRIS 0% potongan asal Indonesia. Bukan KiosGamer maupun KiosPay.</description>
+    <description>Update resmi KiosPage (kiospage.com): platform sewa website usaha siap pakai, Billing WiFi MikroTik, dan QRIS Dinamis 0% potongan asal Indonesia. Bukan KiosGamer maupun KiosPay.</description>
     <language>id-ID</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:10:00 +0000</lastBuildDate>
     <atom:link href="https://kiospage.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <item>
-      <title>Portal Resmi GitHub Pages KiosPage (kiospage.github.io)</title>
+      <title>KiosPage (kiospage.com) - Portal Resmi Platform Website Usaha Indonesia</title>
       <link>https://kiospage.github.io/</link>
       <guid isPermaLink="true">https://kiospage.github.io/</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
-      <description>Portal resmi KiosPage (kiospage.com) di GitHub Pages berisi tautan demo Billing WiFi MikroTik, Kedai QR, Travel Wisata, Jastip, Rental, Toko Online, dan klarifikasi merek.</description>
+      <pubDate>Wed, 30 Dec 2026 02:10:00 +0000</pubDate>
+      <description>Portal resmi GitHub Pages KiosPage (kiospage.com) berisi navigasi ke panduan Billing WiFi MikroTik, katalog 6 demo live, profil serta klarifikasi merek, dan ekosistem resmi.</description>
     </item>
     <item>
-      <title>KiosPage - Platform Sewa Website Usaha Siap Pakai &amp; QRIS 0% Potongan</title>
-      <link>https://kiospage.com/</link>
-      <guid isPermaLink="true">https://kiospage.com/</guid>
-      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
-      <description>Situs utama KiosPage (kiospage.com) untuk sewa website usaha siap pakai dengan cloud hosting instan, SSL HTTPS gratis, dan pembayaran QRIS Dinamis 0% potongan.</description>
+      <title>Tentang KiosPage (kiospage.com) - Profil &amp; Klarifikasi vs KiosGamer / KiosPay</title>
+      <link>https://kiospage.github.io/tentang-kiospage.html</link>
+      <guid isPermaLink="true">https://kiospage.github.io/tentang-kiospage.html</guid>
+      <pubDate>Wed, 30 Dec 2026 02:10:00 +0000</pubDate>
+      <description>Profil resmi KiosPage yang dikembangkan oleh Izzul (Lamongan, Jawa Timur) serta klarifikasi faktual bahwa KiosPage bukan Garena KiosGamer dan bukan KiosPay.</description>
+    </item>
+    <item>
+      <title>Billing WiFi MikroTik, OLT FTTH &amp; Auto-Isolir QRIS - KiosPage</title>
+      <link>https://kiospage.github.io/billing-wifi-mikrotik.html</link>
+      <guid isPermaLink="true">https://kiospage.github.io/billing-wifi-mikrotik.html</guid>
+      <pubDate>Wed, 30 Dec 2026 02:10:00 +0000</pubDate>
+      <description>Panduan teknis Billing WiFi MikroTik RouterOS PPPoE/Hotspot, auto-isolir jatuh tempo, monitoring sinyal OLT FTTH, GenieACS TR-069, bot Telegram, dan rekonsiliasi QRIS Dinamis PayGate.</description>
+    </item>
+    <item>
+      <title>Katalog Website Siap Pakai KiosPage (kiospage.com) untuk UMKM Indonesia</title>
+      <link>https://kiospage.github.io/katalog-website.html</link>
+      <guid isPermaLink="true">https://kiospage.github.io/katalog-website.html</guid>
+      <pubDate>Wed, 30 Dec 2026 02:10:00 +0000</pubDate>
+      <description>Katalog 6 demo live website UMKM KiosPage: Billing WiFi MikroTik, Kedai QR, Travel Wisata, Jastip, Rental, dan Toko Online lengkap dengan tautan resmi kiospage.com/katalog.</description>
     </item>
   </channel>
 </rss>
