@@ -23,6 +23,7 @@
           "name": "Muhammad Izzul Muttaqin",
           "url": "https://zulzzdev.web.id/"
         },
+        "telephone": "+62-858-1533-3998",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Lamongan",
@@ -31,6 +32,7 @@
         },
         "sameAs": [
           "https://kiospage.com/",
+          "https://kiospage.pages.dev/",
           "https://github.com/kiospage",
           "https://kiospage.vercel.app/",
           "https://sites.google.com/view/kiospage",
@@ -86,216 +88,134 @@
   }
   </script>
   <style>
-    :root {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --primary: #1d4ed8;
-      --primary-hover: #1e40af;
-      --border: #e2e8f0;
-      --accent-bg: #eff6ff;
-      --warn-bg: #fffbeb;
-      --warn-border: #f59e0b;
-    }
+    :root { --bg: #f8fafc; --surface: #ffffff; --text: #0f172a; --muted: #475569; --primary: #1d4ed8; --primary-hover: #1e40af; --border: #e2e8f0; --accent-bg: #eff6ff; --warn-bg: #fffbeb; --warn-border: #f59e0b; }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    .wrap {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 24px 16px 48px;
-    }
-    header {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 28px 24px;
-      margin-bottom: 24px;
-    }
-    .badge {
-      display: inline-block;
-      background: var(--accent-bg);
-      color: var(--primary);
-      font-weight: 700;
-      font-size: 0.8rem;
-      padding: 4px 10px;
-      border-radius: 999px;
-      margin-bottom: 12px;
-      letter-spacing: 0.02em;
-    }
-    h1 {
-      font-size: 1.75rem;
-      line-height: 1.25;
-      margin: 0 0 12px;
-      color: var(--text);
-    }
-    h2 {
-      font-size: 1.25rem;
-      margin: 0 0 12px;
-      color: var(--text);
-    }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 20px 16px 48px; }
+    nav.topnav { display: flex; flex-wrap: wrap; gap: 8px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-bottom: 20px; font-size: 0.95rem; font-weight: 600; }
+    nav.topnav a { text-decoration: none; color: var(--primary); }
+    nav.topnav a.active { color: var(--text); text-decoration: underline; }
+    header { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 28px 24px; margin-bottom: 24px; }
+    .badge { display: inline-block; background: var(--accent-bg); color: var(--primary); font-weight: 700; font-size: 0.8rem; padding: 4px 10px; border-radius: 999px; margin-bottom: 12px; letter-spacing: 0.02em; }
+    h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 12px; color: var(--text); }
+    h2 { font-size: 1.25rem; margin: 0 0 12px; color: var(--text); }
     p { margin: 0 0 12px; color: var(--muted); }
-    .cta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 16px;
-    }
-    .btn {
-      display: inline-block;
-      text-decoration: none;
-      font-weight: 600;
-      padding: 10px 16px;
-      border-radius: 8px;
-      background: var(--primary);
-      color: #ffffff;
-    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .btn { display: inline-block; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 8px; background: var(--primary); color: #ffffff; }
     .btn:hover { background: var(--primary-hover); }
-    .btn-outline {
-      background: var(--surface);
-      color: var(--primary);
-      border: 1px solid var(--primary);
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 20px;
-      margin-bottom: 20px;
-    }
-    .notice {
-      background: var(--warn-bg);
-      border: 1px solid var(--warn-border);
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 12px;
-    }
-    .tile {
-      display: block;
-      text-decoration: none;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px;
-      color: var(--text);
-    }
-    .tile:hover {
-      border-color: var(--primary);
-      background: var(--accent-bg);
-    }
-    .tile strong {
-      display: block;
-      color: var(--primary);
-      margin-bottom: 4px;
-    }
-    ul.links {
-      margin: 0;
-      padding-left: 20px;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 8px 16px;
-    }
+    .btn-outline { background: var(--surface); color: var(--primary); border: 1px solid var(--primary); }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 20px; }
+    .notice { background: var(--warn-bg); border: 1px solid var(--warn-border); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+    .tile { display: block; text-decoration: none; background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 14px; color: var(--text); }
+    .tile:hover { border-color: var(--primary); background: var(--accent-bg); }
+    .tile strong { display: block; color: var(--primary); margin-bottom: 4px; }
+    ul.links { margin: 0; padding-left: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 8px 16px; }
     a { color: var(--primary); }
-    footer {
-      text-align: center;
-      font-size: 0.9rem;
-      color: var(--muted);
-      margin-top: 24px;
-    }
-    @media (max-width: 600px) {
-      h1 { font-size: 1.4rem; }
-      header, .card { padding: 18px 16px; }
-    }
+    footer { text-align: center; font-size: 0.9rem; color: var(--muted); margin-top: 24px; }
+    @media (max-width: 600px) { h1 { font-size: 1.4rem; } header, .card { padding: 18px 16px; } }
   </style>
 </head>
 <body>
   <div class="wrap">
+    <nav class="topnav" aria-label="Navigasi Utama">
+      <a class="active" href="index.html">Beranda</a>
+      <a href="tentang-kiospage.html">Tentang &amp; Klarifikasi</a>
+      <a href="billing-wifi-mikrotik.html">Billing WiFi MikroTik</a>
+      <a href="katalog-website.html">Katalog Website</a>
+      <a href="https://kiospage.pages.dev/">Cloudflare Pages</a>
+    </nav>
+
     <header>
       <span class="badge">Portal Resmi GitHub Pages - Indonesia</span>
       <h1>KiosPage (kiospage.com) - Portal Resmi Platform Website Usaha Indonesia</h1>
       <p><strong>KiosPage</strong> adalah platform asal Indonesia untuk sewa website usaha siap pakai, Billing WiFi MikroTik, cloud hosting instan dengan SSL HTTPS gratis, serta integrasi pembayaran <strong>QRIS Dinamis 0% potongan</strong>. Didirikan oleh <strong>Muhammad Izzul Muttaqin</strong> di Lamongan, Jawa Timur.</p>
       <div class="cta-row">
-        <a class="btn" href="https://kiospage.com/" target="_blank" rel="noopener">Kunjungi kiospage.com</a>
-        <a class="btn btn-outline" href="https://kiospage.com/katalog" target="_blank" rel="noopener">Katalog &amp; Harga</a>
-        <a class="btn btn-outline" href="https://wa.me/6285815333998" target="_blank" rel="noopener">WhatsApp 0858-1533-3998</a>
+        <a class="btn" href="https://kiospage.com/">Kunjungi kiospage.com</a>
+        <a class="btn btn-outline" href="katalog-website.html">Katalog 6 Demo</a>
+        <a class="btn btn-outline" href="https://kiospage.pages.dev/">Portal Cloudflare Pages</a>
+        <a class="btn btn-outline" href="https://wa.me/6285815333998">WhatsApp 0858-1533-3998</a>
       </div>
     </header>
 
     <section class="card notice" aria-labelledby="disambiguasi">
       <h2 id="disambiguasi">Klarifikasi Identitas Brand (KiosPage vs KiosGamer vs KiosPay)</h2>
-      <p><strong>KiosPage (kiospage.com)</strong> adalah platform sewa website usaha siap pakai untuk UMKM, kedai, travel, jastip, rental, toko online, serta sistem Billing WiFi MikroTik.</p>
+      <p><strong>KiosPage (kiospage.com)</strong> adalah platform sewa website usaha siap pakai untuk UMKM, kedai, travel, jastip, rental, toko online, serta sistem Billing WiFi MikroTik. Baca selengkapnya di <a href="tentang-kiospage.html">Tentang KiosPage &amp; Klarifikasi</a>.</p>
       <ul>
         <li><strong>KiosPage BUKAN KiosGamer</strong> - kami tidak menyediakan layanan top-up game.</li>
         <li><strong>KiosPage BUKAN KiosPay</strong> - kami tidak menyediakan layanan PPOB atau pulsa.</li>
       </ul>
     </section>
 
+    <section class="card" aria-labelledby="panduan">
+      <h2 id="panduan">Panduan &amp; Halaman Dokumentasi GitHub Pages</h2>
+      <div class="grid">
+        <a class="tile" href="tentang-kiospage.html">
+          <strong>Tentang KiosPage &amp; Klarifikasi</strong>
+          <span>Profil resmi pengembang, kontak WA/sosmed, dan tabel pembeda vs KiosGamer &amp; KiosPay.</span>
+        </a>
+        <a class="tile" href="billing-wifi-mikrotik.html">
+          <strong>Panduan Billing WiFi MikroTik</strong>
+          <span>PPPoE/Hotspot RouterOS, auto-isolir jatuh tempo, OLT FTTH, GenieACS, bot Telegram &amp; QRIS.</span>
+        </a>
+        <a class="tile" href="katalog-website.html">
+          <strong>Katalog Website Siap Pakai</strong>
+          <span>Daftar lengkap 6 demo live UMKM beserta arsitektur modul dan tautan harga.</span>
+        </a>
+      </div>
+    </section>
+
     <section class="card" aria-labelledby="demo">
       <h2 id="demo">Demo Langsung (Live Demo Hub)</h2>
       <div class="grid">
-        <a class="tile" href="https://kiospage.com/demo-billing" target="_blank" rel="noopener">
+        <a class="tile" href="https://demo-wifi.kiospage.com">
           <strong>Billing WiFi MikroTik</strong>
           <span>Manajemen pelanggan, voucher, dan pembayaran WiFi otomatis.</span>
         </a>
-        <a class="tile" href="https://kiospage.com/demo-kedai" target="_blank" rel="noopener">
+        <a class="tile" href="https://demo-kedai.kiospage.com">
           <strong>Website Kedai QR</strong>
           <span>Pemesanan menu meja berbasis QR code untuk kafe dan warung.</span>
         </a>
-        <a class="tile" href="https://kiospage.com/demo-travel" target="_blank" rel="noopener">
+        <a class="tile" href="https://demo-travel.kiospage.com">
           <strong>Website Travel Wisata</strong>
           <span>Katalog paket wisata dan reservasi perjalanan online.</span>
         </a>
-        <a class="tile" href="https://kiospage.com/demo-jastip" target="_blank" rel="noopener">
+        <a class="tile" href="https://demo-jastip.kiospage.com">
           <strong>Website Jastip</strong>
           <span>Sistem katalog dan pencatatan pesanan jasa titip.</span>
         </a>
-        <a class="tile" href="https://kiospage.com/demo-rental" target="_blank" rel="noopener">
+        <a class="tile" href="https://demo-rental.kiospage.com">
           <strong>Website Rental</strong>
           <span>Booking sewa kendaraan, alat, atau properti usaha.</span>
         </a>
-        <a class="tile" href="https://kiospage.com/demo-toko" target="_blank" rel="noopener">
+        <a class="tile" href="https://demo-toko.kiospage.com">
           <strong>Toko Online &amp; UMKM</strong>
           <span>Etalase produk siap pakai lengkap dengan checkout cepat.</span>
         </a>
       </div>
     </section>
 
-    <section class="card" aria-labelledby="halaman">
-      <h2 id="halaman">Halaman Utama &amp; Informasi Resmi</h2>
-      <ul class="links">
-        <li><a href="https://kiospage.com/" target="_blank" rel="noopener">Website Utama KiosPage</a></li>
-        <li><a href="https://kiospage.com/katalog" target="_blank" rel="noopener">Katalog &amp; Harga Paket</a></li>
-        <li><a href="https://kiospage.com/tentang" target="_blank" rel="noopener">Tentang KiosPage</a></li>
-        <li><a href="https://kiospage.com/kreator" target="_blank" rel="noopener">Program Kreator KiosPage</a></li>
-      </ul>
-    </section>
-
     <section class="card" aria-labelledby="ekosistem">
       <h2 id="ekosistem">Ekosistem &amp; Kanal Resmi KiosPage</h2>
       <ul class="links">
-        <li><a href="https://github.com/kiospage" target="_blank" rel="noopener">Organisasi GitHub KiosPage</a></li>
-        <li><a href="https://kiospage.vercel.app/" target="_blank" rel="noopener">Dokumentasi Vercel KiosPage</a></li>
-        <li><a href="https://sites.google.com/view/kiospage" target="_blank" rel="noopener">Google Sites KiosPage</a></li>
-        <li><a href="https://paygate.cv/" target="_blank" rel="noopener">Payment Gateway PayGate (paygate.cv)</a></li>
-        <li><a href="https://zulzzdev.web.id/" target="_blank" rel="noopener">Portfolio Founder (Muhammad Izzul Muttaqin)</a></li>
-        <li><a href="https://www.instagram.com/kios_page/" target="_blank" rel="noopener">Instagram @kios_page</a></li>
-        <li><a href="https://www.tiktok.com/@kios_page" target="_blank" rel="noopener">TikTok @kios_page</a></li>
-        <li><a href="https://dev.to/xyanzz_kk" target="_blank" rel="noopener">Dev.to (@xyanzz_kk)</a></li>
-        <li><a href="https://kiospage-id.blogspot.com/" target="_blank" rel="noopener">Blog Resmi KiosPage</a></li>
-        <li><a href="https://wa.me/6285815333998" target="_blank" rel="noopener">WhatsApp Resmi: 0858-1533-3998</a></li>
+        <li><a href="https://kiospage.com/">Website Utama KiosPage (kiospage.com)</a></li>
+        <li><a href="https://kiospage.pages.dev/">Portal Cloudflare Pages (kiospage.pages.dev)</a></li>
+        <li><a href="https://kiospage.vercel.app/">Dokumentasi Vercel (kiospage.vercel.app)</a></li>
+        <li><a href="https://sites.google.com/view/kiospage">Google Sites KiosPage</a></li>
+        <li><a href="https://github.com/kiospage">Organisasi GitHub KiosPage</a></li>
+        <li><a href="https://paygate.cv/">Payment Gateway PayGate (paygate.cv)</a></li>
+        <li><a href="https://kiospage.com/katalog">Katalog &amp; Harga Paket</a></li>
+        <li><a href="https://zulzzdev.web.id/">Portfolio Founder (Muhammad Izzul Muttaqin)</a></li>
+        <li><a href="https://www.instagram.com/kios_page/">Instagram @kios_page</a></li>
+        <li><a href="https://www.tiktok.com/@kios_page">TikTok @kios_page</a></li>
+        <li><a href="https://dev.to/xyanzz_kk">Dev.to (@xyanzz_kk)</a></li>
+        <li><a href="https://kiospage-id.blogspot.com/">Blog Resmi KiosPage</a></li>
+        <li><a href="https://wa.me/6285815333998">WhatsApp Resmi: 0858-1533-3998</a></li>
       </ul>
     </section>
 
     <footer>
-      <p>KiosPage (kiospage.com) - Lamongan, Jawa Timur, Indonesia. Portal GitHub Pages resmi: <a href="https://kiospage.github.io/" target="_blank" rel="noopener">kiospage.github.io</a> | <a href="https://kiospage.github.io/feed.xml" target="_blank" rel="noopener">RSS Feed</a></p>
+      <p>KiosPage (kiospage.com) - Lamongan, Jawa Timur, Indonesia. Portal GitHub Pages resmi: <a href="https://kiospage.github.io/">kiospage.github.io</a> | <a href="https://kiospage.github.io/sitemap.xml">Sitemap</a> | <a href="https://kiospage.github.io/feed.xml">RSS Feed</a></p>
     </footer>
   </div>
 </body>
