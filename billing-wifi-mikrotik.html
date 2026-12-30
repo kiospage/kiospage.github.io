@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Billing WiFi MikroTik, OLT FTTH &amp; Auto-Isolir QRIS - KiosPage</title>
+  <meta name="description" content="Panduan teknis Billing WiFi MikroTik untuk operator RT/RW Net &amp; ISP: integrasi PPPoE/Hotspot RouterOS, auto-isolir jatuh tempo, monitoring sinyal OLT FTTH, GenieACS TR-069, bot Telegram, dan rekonsiliasi QRIS Dinamis.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://kiospage.github.io/billing-wifi-mikrotik.html">
+  <link rel="alternate" type="application/rss+xml" title="KiosPage" href="https://kiospage.github.io/feed.xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Billing WiFi MikroTik, OLT FTTH & Auto-Isolir QRIS - KiosPage",
+    "inLanguage": "id-ID",
+    "author": {
+      "@type": "Person",
+      "name": "Muhammad Izzul Muttaqin",
+      "url": "https://zulzzdev.web.id/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "KiosPage",
+      "url": "https://kiospage.com/"
+    },
+    "mainEntityOfPage": "https://kiospage.github.io/billing-wifi-mikrotik.html",
+    "dateModified": "2026-12-30"
+  }
+  </script>
+  <style>
+    :root { --bg: #f8fafc; --surface: #ffffff; --text: #0f172a; --muted: #475569; --primary: #1d4ed8; --primary-hover: #1e40af; --border: #e2e8f0; --accent-bg: #eff6ff; --code-bg: #0f172a; --code-text: #e2e8f0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 20px 16px 48px; }
+    nav.topnav { display: flex; flex-wrap: wrap; gap: 8px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-bottom: 20px; font-size: 0.95rem; font-weight: 600; }
+    nav.topnav a { text-decoration: none; color: var(--primary); }
+    nav.topnav a.active { color: var(--text); text-decoration: underline; }
+    header { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 26px 24px; margin-bottom: 20px; }
+    .badge { display: inline-block; background: var(--accent-bg); color: var(--primary); font-weight: 700; font-size: 0.8rem; padding: 4px 10px; border-radius: 999px; margin-bottom: 10px; }
+    h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 12px; }
+    h2 { font-size: 1.25rem; margin: 0 0 10px; color: var(--text); }
+    p { margin: 0 0 12px; color: var(--muted); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .btn { display: inline-block; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 8px; background: var(--primary); color: #ffffff; }
+    .btn:hover { background: var(--primary-hover); }
+    .btn-outline { background: var(--surface); color: var(--primary); border: 1px solid var(--primary); }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 18px; }
+    pre { background: var(--code-bg); color: var(--code-text); padding: 14px; border-radius: 8px; overflow-x: auto; font-size: 0.88rem; }
+    ul, ol { margin: 0; padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 6px; }
+    a { color: var(--primary); }
+    footer { text-align: center; font-size: 0.9rem; color: var(--muted); margin-top: 24px; }
+    @media (max-width: 600px) { h1 { font-size: 1.38rem; } header, .card { padding: 16px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topnav" aria-label="Navigasi Utama">
+      <a href="index.html">Beranda</a>
+      <a href="tentang-kiospage.html">Tentang &amp; Klarifikasi</a>
+      <a class="active" href="billing-wifi-mikrotik.html">Billing WiFi MikroTik</a>
+      <a href="katalog-website.html">Katalog Website</a>
+      <a href="https://kiospage.pages.dev/panduan-umkm">Panduan UMKM</a>
+    </nav>
+
+    <header>
+      <span class="badge">Panduan Teknis ISP &amp; RT/RW Net</span>
+      <h1>Billing WiFi MikroTik, OLT FTTH &amp; Auto-Isolir QRIS - KiosPage</h1>
+      <p>Arsitektur sistem billing WiFi modern oleh <a href="https://kiospage.com/">KiosPage (kiospage.com)</a> dirancang untuk operator RT/RW Net dan ISP lokal Indonesia agar penagihan bulanan, pemutusan layanan jatuh tempo, pemantauan redaman fiber optic, serta aktivasi ulang pasca bayar berjalan otomatis 24 jam.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://demo-wifi.kiospage.com">Coba Live Demo Billing WiFi</a>
+        <a class="btn btn-outline" href="https://kiospage.com/">Kunjungi kiospage.com</a>
+        <a class="btn btn-outline" href="https://paygate.cv/">Integrasi PayGate QRIS</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>1. Integrasi MikroTik RouterOS (PPPoE &amp; Hotspot)</h2>
+      <p>Sistem billing berkomunikasi langsung dengan RouterOS melalui API/REST API (atau VPN WireGuard/L2TP terenkripsi jika router berada di balik IP privat NAT) untuk mengelola siklus hidup akun pelanggan:</p>
+      <ul>
+        <li><strong>PPPoE Secret &amp; Profile:</strong> Sinkronisasi pembuatan username, password, limit bandwidth (rate-limit), dan pemindahan profile antara paket aktif dan profile isolir.</li>
+        <li><strong>Hotspot Voucher &amp; Member:</strong> Pembuatan batch voucher berbasis durasi/kuota, cetak kode QR login, serta monitoring sesi aktif secara real-time.</li>
+        <li><strong>Disconnect Active Session:</strong> Saat terjadi perubahan paket atau isolir, sesi PPPoE/Hotspot aktif diputus otomatis agar RouterOS langsung menerapkan profile baru.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. Auto-Isolir Jatuh Tempo &amp; Redirect Halaman Tagihan</h2>
+      <p>Scheduler harian memeriksa invoice yang melewati tanggal jatuh tempo dan grace period. Pelanggan yang belum melunasi tagihan tidak langsung terputus tanpa informasi, melainkan diarahkan ke halaman portal tagihan:</p>
+      <ol>
+        <li>Perubahan profile PPPoE pelanggan ke <code>ISOLIR</code> atau penambahan IP ke <code>address-list=isolir</code>.</li>
+        <li>Aturan NAT firewall mengarahkan trafik HTTP/portal pelanggan isolir ke halaman pemberitahuan tagihan lengkap dengan kode QRIS pembayaran.</li>
+        <li>Setelah pembayaran terverifikasi otomatis, profile dikembalikan ke paket semula dan sesi aktif di-refresh.</li>
+      </ol>
+      <pre><code># Contoh konsep aturan firewall address-list untuk redirect isolir
+/ip firewall filter add chain=forward src-address-list=isolir protocol=udp dst-port=53 action=accept comment="Izinkan DNS untuk isolir"
+/ip firewall filter add chain=forward src-address-list=isolir dst-address-list=!pembayaran action=drop comment="Blokir trafik luar saat isolir"</code></pre>
+    </section>
+
+    <section class="card">
+      <h2>3. Monitoring Sinyal Optik OLT FTTH (EPON / GPON)</h2>
+      <p>Selain manajemen billing, operator jaringan fiber perlu memantau kesehatan jalur optik dari OLT hingga ONT pelanggan. Dashboard memantau metrik RX/TX power (dBm), status ONU online/offline, dying gasp (listrik rumah pelanggan padam), serta LOS (kabel fiber terputus) untuk mempercepat respon teknisi lapangan.</p>
+    </section>
+
+    <section class="card">
+      <h2>4. GenieACS TR-069 untuk Manajemen ONT Jarak Jauh</h2>
+      <p>Integrasi <strong>GenieACS (CWMP / TR-069)</strong> memungkinkan tim NOC mengubah nama WiFi (SSID), mengganti password router pelanggan, memeriksa jumlah perangkat terhubung, melakukan reboot ONT, hingga membaca redaman optik tanpa harus datang ke lokasi pelanggan.</p>
+    </section>
+
+    <section class="card">
+      <h2>5. Bot Telegram untuk Lookup Cepat Teknisi</h2>
+      <p>Teknisi lapangan dapat mencari data pelanggan melalui bot Telegram terotorisasi: status bayar bulan berjalan, paket aktif, alamat/koordinat ODP, redaman RX ONT, serta riwayat pembayaran terbaru. Perintah cepat ini memangkas waktu koordinasi saat penanganan gangguan di area RT/RW Net.</p>
+    </section>
+
+    <section class="card">
+      <h2>6. Rekonsiliasi Otomatis QRIS Dinamis via PayGate</h2>
+      <p>Setiap invoice memiliki nominal unik atau tagihan berbasis <strong>QRIS Dinamis EMVCo</strong> melalui <a href="https://paygate.cv/">PayGate (paygate.cv)</a> dengan potongan 0%. Ketika mutasi pembayaran masuk, webhook bertanda tangan kriptografis memicu sistem billing untuk menandai invoice LUNAS dan membuka isolir di MikroTik dalam hitungan detik.</p>
+    </section>
+
+    <section class="card">
+      <h2>Tautan Ekosistem Resmi KiosPage</h2>
+      <ul>
+        <li>Live Demo Billing WiFi: <a href="https://demo-wifi.kiospage.com">https://demo-wifi.kiospage.com</a></li>
+        <li>Situs Utama KiosPage: <a href="https://kiospage.com/">https://kiospage.com/</a></li>
+        <li>Cloudflare Pages Portal: <a href="https://kiospage.pages.dev/">https://kiospage.pages.dev/</a></li>
+        <li>Dokumentasi Vercel: <a href="https://kiospage.vercel.app/">https://kiospage.vercel.app/</a></li>
+        <li>Google Sites: <a href="https://sites.google.com/view/kiospage">https://sites.google.com/view/kiospage</a></li>
+        <li>GitHub Organization: <a href="https://github.com/kiospage">https://github.com/kiospage</a></li>
+        <li>Payment Gateway PayGate: <a href="https://paygate.cv/">https://paygate.cv/</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>KiosPage (kiospage.com) - Lamongan, Jawa Timur, Indonesia | <a href="index.html">Beranda</a> | <a href="tentang-kiospage.html">Tentang</a> | <a href="katalog-website.html">Katalog</a> | <a href="https://kiospage.github.io/feed.xml">RSS Feed</a></p>
+    </footer>
+  </div>
+</body>
+</html>
